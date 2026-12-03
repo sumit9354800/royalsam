@@ -4,7 +4,7 @@
  */
 
 export const site = {
-  name: "Royal Sam Interior",
+  name: "Alfa solution",
   tagline: "Crafting Spaces. Creating Experiences.",
   phoneDisplay: "+91 92679 76708",
   phoneE164: "+919267976708",
