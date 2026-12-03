@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-ivory font-sans text-charcoal antialiased; font-feature-settings: "ss01"; }
+  h1, h2, h3, h4 { @apply font-serif font-medium; letter-spacing: -0.01em; }
+  ::selection { background: #b9955b; color: #fff; }
+  :focus-visible { outline: 2px solid #b9955b; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .container-site { @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-12; }
+  .eyebrow { @apply inline-flex items-center gap-3 font-sans text-[11px] font-semibold uppercase tracking-luxe text-gold; }
+  .eyebrow::before { content: ""; @apply h-px w-8 bg-gold; }
+  .eyebrow-plain::before { display: none; }
+  .section { @apply py-24 md:py-32 lg:py-40; }
+  .display { @apply font-serif font-light leading-[1.02]; }
+  .field {
+    @apply w-full border-0 border-b border-stone-line bg-transparent px-0 py-3 text-[15px] text-charcoal placeholder:text-stone-muted/60
+      transition-colors duration-300 focus:border-gold focus:outline-none focus:ring-0;
+  }
+  .field-label { @apply mb-1 block text-[11px] font-semibold uppercase tracking-[0.2em] text-stone-muted; }
+}
